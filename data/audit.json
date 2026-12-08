@@ -1,0 +1,2010 @@
+[
+  {
+    "timestamp": "2026-03-29T13:57:08.462989",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T13:57:12.588903",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T13:57:31.609066",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T13:58:27.913439",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN002 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T13:58:53.586237",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN002 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:27:03.171382",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:30:42.549929",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE001",
+    "details": "Case created: Break in and theft"
+  },
+  {
+    "timestamp": "2026-03-29T16:30:47.951074",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:31:45.240091",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE001",
+    "details": "Uploaded: CCTV cam 1 footage.mp4 (Block #2)"
+  },
+  {
+    "timestamp": "2026-03-29T16:31:47.943172",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:32:31.978405",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE001",
+    "details": "Uploaded: cam 4.png (Block #3)"
+  },
+  {
+    "timestamp": "2026-03-29T16:32:34.503407",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:33:01.425419",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE001",
+    "details": "Uploaded: cam 2 still.jpg (Block #4)"
+  },
+  {
+    "timestamp": "2026-03-29T16:33:04.346545",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:33:11.646709",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:33:25.006739",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:33:36.435031",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF003 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:35:47.056140",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE002",
+    "details": "Case created: Car Accident"
+  },
+  {
+    "timestamp": "2026-03-29T16:35:50.891227",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:36:36.270578",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE002",
+    "details": "Uploaded: Crash scene.jpg (Block #6)"
+  },
+  {
+    "timestamp": "2026-03-29T16:36:38.888103",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:36:58.564131",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE002",
+    "details": "Uploaded: car-accident-rescue.mp4 (Block #7)"
+  },
+  {
+    "timestamp": "2026-03-29T16:37:01.204743",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:37:16.460994",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE002",
+    "details": "Uploaded: footprint.jpg (Block #8)"
+  },
+  {
+    "timestamp": "2026-03-29T16:37:18.978265",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:38:02.909526",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE002",
+    "details": "Uploaded: Blood alcohol report.pdf (Block #9)"
+  },
+  {
+    "timestamp": "2026-03-29T16:38:06.541811",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:38:16.097442",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF003 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:38:28.575705",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF002 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:40:01.670224",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE003",
+    "details": "Case created: Homicide"
+  },
+  {
+    "timestamp": "2026-03-29T16:40:08.321161",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE003",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:40:38.512820",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE003",
+    "details": "Uploaded: crime scene 101.jpg (Block #11)"
+  },
+  {
+    "timestamp": "2026-03-29T16:40:40.912453",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE003",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:41:20.366114",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE003",
+    "details": "Uploaded: will and testament.docx (Block #12)"
+  },
+  {
+    "timestamp": "2026-03-29T16:41:23.126974",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE003",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:41:51.125330",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE003",
+    "details": "Uploaded: Toxicology report.pdf (Block #13)"
+  },
+  {
+    "timestamp": "2026-03-29T16:41:53.765405",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE003",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:42:04.029897",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF002 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:42:22.122338",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF003 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:43:04.654618",
+    "officer_id": "OFF003",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF003 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:43:19.796231",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN002 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:43:40.536720",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN002 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-29T16:43:48.378603",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN002 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:44:04.772714",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:44:08.395403",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:44:20.638053",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE001",
+    "details": "Opened: CASE001_20260329_163301_cam 2 still.jpg"
+  },
+  {
+    "timestamp": "2026-03-29T16:45:01.207198",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:45:53.495532",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:46:08.415624",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN002 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:46:17.019796",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN002 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-29T16:46:38.164039",
+    "officer_id": "ADMIN002",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN002 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T16:48:01.786469",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T16:48:04.791654",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:48:07.794664",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EXPORT_CERTIFICATE",
+    "case_id": "CASE001",
+    "details": "Exported: CASE001_cert_20260329_164807.pdf"
+  },
+  {
+    "timestamp": "2026-03-29T16:50:52.907259",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:54:13.253312",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE004",
+    "details": "Case created: Landowner vs. Renter Lease Dispute"
+  },
+  {
+    "timestamp": "2026-03-29T16:54:18.944569",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:54:47.050541",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE004",
+    "details": "Uploaded: Draft lease doc.docx (Block #15)"
+  },
+  {
+    "timestamp": "2026-03-29T16:54:49.521435",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:55:05.060061",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE004",
+    "details": "Uploaded: Court Bail doc.docx (Block #16)"
+  },
+  {
+    "timestamp": "2026-03-29T16:55:07.755278",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:55:42.665545",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE004",
+    "details": "Uploaded: burglar cam.mp4 (Block #17)"
+  },
+  {
+    "timestamp": "2026-03-29T16:55:45.795072",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:58:45.969587",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE005",
+    "details": "Case created: Forced enrty investigation"
+  },
+  {
+    "timestamp": "2026-03-29T16:58:52.505014",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE005",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:59:31.360249",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE005",
+    "details": "Uploaded: Suspect cctv still.jpg (Block #19)"
+  },
+  {
+    "timestamp": "2026-03-29T16:59:33.779910",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE005",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T16:59:55.786799",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE005",
+    "details": "Uploaded: Draft of leave and licence.docx (Block #20)"
+  },
+  {
+    "timestamp": "2026-03-29T16:59:58.498109",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE005",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T17:00:03.346327",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T17:04:09.444215",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T17:04:15.124122",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T17:06:13.147057",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T17:06:17.501369",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T17:12:07.219646",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T17:12:42.693204",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T17:12:45.705022",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EXPORT_CERTIFICATE",
+    "case_id": "CASE001",
+    "details": "Exported: CASE001_cert_20260329_171245.pdf"
+  },
+  {
+    "timestamp": "2026-03-29T17:13:03.089828",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T17:27:11.639807",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T17:27:17.227460",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-29T17:27:27.046571",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-29T17:27:42.745847",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-03-29T17:28:07.644085",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-03-30T00:44:49.453989",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-30T00:46:14.443386",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T00:47:01.445680",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T00:50:49.324810",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T00:51:38.071255",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T00:51:43.753594",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-30T00:51:53.326536",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-03-30T00:53:13.369001",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-30T00:54:21.348091",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "EVIDENCE_INADMISSIBLE",
+    "case_id": "CASE001",
+    "details": "Block #2 marked inadmissible. Reason: no proper authority"
+  },
+  {
+    "timestamp": "2026-03-30T00:54:23.056997",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-30T00:55:13.234696",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-03-30T00:57:08.508649",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-30T00:58:19.028119",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T01:00:25.454758",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T01:01:15.347825",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-30T01:03:22.354717",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-30T01:03:34.641167",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-03-30T01:04:23.924990",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-30T01:06:26",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-03-31T14:52:13.411712",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-31T14:59:57.658945",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-31T15:02:19.530271",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-31T15:02:36.726936",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-31T15:02:45.574643",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-03-31T15:03:31.228559",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-31T15:05:02.249665",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-03-31T17:05:45.331015",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-03-31T17:08:40.351794",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-31T17:10:45.915320",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-03-31T17:11:01.038075",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-03-31T17:11:09.996849",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-03-31T17:11:45.940276",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-03-31T17:12:56.335780",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T00:55:56.331423",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T00:58:33.457623",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T00:59:32.712167",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T00:59:54.009379",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T01:00:08.548536",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T01:00:57.084428",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T01:02:21.784535",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T04:03:43.709083",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T04:03:59.798521",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_DEACTIVATED",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 deactivated officer OFF004"
+  },
+  {
+    "timestamp": "2026-04-01T04:04:04.375968",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_ACTIVATED",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 activated officer OFF004"
+  },
+  {
+    "timestamp": "2026-04-01T04:04:15.391430",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T04:04:26.567125",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "INADMISSIBLE_REVERSED",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 reversed ruling for Block #2"
+  },
+  {
+    "timestamp": "2026-04-01T04:04:28.464961",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T04:04:52.433472",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T04:05:01.389917",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T04:06:52.619838",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:07:07.098007",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:07:20.252837",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T04:08:02.220157",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T04:08:16.184111",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T04:08:31.202051",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T04:08:47.252560",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T04:09:18.482887",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:13:20.750525",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:13:31.578908",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE001",
+    "details": "Opened: CASE001_20260329_163231_cam 4.png"
+  },
+  {
+    "timestamp": "2026-04-01T04:14:04.434245",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:14:10.357158",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE001",
+    "details": "Opened: CASE001_20260329_163231_cam 4.png"
+  },
+  {
+    "timestamp": "2026-04-01T04:14:29.848022",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:16:05.679575",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:21:51.469590",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:22:20.034977",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:22:38.042231",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:22:50.515633",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:23:09.880060",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:24:05.985398",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:24:17.463889",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE001",
+    "details": "Opened: CASE001_20260329_163301_cam 2 still.jpg"
+  },
+  {
+    "timestamp": "2026-04-01T04:24:25.621219",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE001",
+    "details": "Opened: CASE001_20260329_163231_cam 4.png"
+  },
+  {
+    "timestamp": "2026-04-01T04:25:28.174404",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE001",
+    "details": "Uploaded: TCP_SUM_SERVER.txt (Block #21)"
+  },
+  {
+    "timestamp": "2026-04-01T04:25:31.048748",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:26:05.939861",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T04:27:01.837131",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T04:27:18.402860",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T04:28:10.876835",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_ADDED",
+    "case_id": "N/A",
+    "details": "Admin added officer OFF010 (Safa Fathima)"
+  },
+  {
+    "timestamp": "2026-04-01T04:28:21.738734",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_DEACTIVATED",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 deactivated officer OFF010"
+  },
+  {
+    "timestamp": "2026-04-01T04:29:01.484079",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T07:08:10.843032",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:08:25.084841",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:09:26.688301",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:09:37.729500",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:10:09.296404",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:10:42.489043",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE005",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T07:11:38.254914",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:17:42.655878",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:19:01.273534",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:19:39.766829",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:19:46.881411",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_ACTIVATED",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 activated officer OFF010"
+  },
+  {
+    "timestamp": "2026-04-01T07:19:59.468880",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:20:31.893092",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:23:55.093060",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:25:20.574719",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:25:26.235137",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:25:36.099826",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:26:10.552480",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T07:28:57.453493",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T07:35:11.432494",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF002 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T07:35:19.576594",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:35:46.756791",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE003",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:36:10.613722",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE003",
+    "details": "Opened: CASE003_20260329_164151_Toxicology report.pdf"
+  },
+  {
+    "timestamp": "2026-04-01T07:37:34.196264",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:38:22.648113",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE005",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:39:17.586837",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE005",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T07:39:44.552607",
+    "officer_id": "OFF002",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:20:15.609972",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T08:20:19.483392",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:20:40.685070",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T08:47:47.246907",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T08:48:11.448521",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_ADDED",
+    "case_id": "N/A",
+    "details": "Admin added officer OFF007 (LEX)"
+  },
+  {
+    "timestamp": "2026-04-01T08:49:23.167465",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "PASSWORD_RESET",
+    "case_id": "N/A",
+    "details": "Admin reset password for OFF007"
+  },
+  {
+    "timestamp": "2026-04-01T08:49:31.162623",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "OFFICER_DEACTIVATED",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 deactivated officer OFF007"
+  },
+  {
+    "timestamp": "2026-04-01T08:50:24.077982",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T08:50:35.313119",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T08:52:03.881240",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:53:38.504290",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:54:07.706731",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "CASE_CREATED",
+    "case_id": "CASE007",
+    "details": "Case created: BANK"
+  },
+  {
+    "timestamp": "2026-04-01T08:54:42.728300",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:54:54.641665",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EVIDENCE_UPLOADED",
+    "case_id": "CASE007",
+    "details": "Uploaded: TCP_SUM_SERVER.txt (Block #23)"
+  },
+  {
+    "timestamp": "2026-04-01T08:54:56.659400",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T08:55:00.789988",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE007",
+    "details": "Opened: CASE007_20260401_085454_TCP_SUM_SERVER.txt"
+  },
+  {
+    "timestamp": "2026-04-01T08:55:13.104559",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T08:55:24.314300",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T08:56:05.310910",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T08:56:37.013385",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "EVIDENCE_INADMISSIBLE",
+    "case_id": "CASE001",
+    "details": "Block #2 marked inadmissible. Reason: reason"
+  },
+  {
+    "timestamp": "2026-04-01T08:56:39.402016",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_VIEW_CHAIN",
+    "case_id": "CASE001",
+    "details": "Admin ADMIN001 viewed chain"
+  },
+  {
+    "timestamp": "2026-04-01T08:56:57.429742",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "admin ADMIN001 logged out"
+  },
+  {
+    "timestamp": "2026-04-01T08:57:09.988227",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-01T08:59:25.096720",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T09:00:54.141426",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T09:01:12.731035",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T09:02:12.730322",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-01T09:02:16.602739",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "EXPORT_CERTIFICATE",
+    "case_id": "CASE001",
+    "details": "Exported: CASE001_cert_20260401_090216.pdf"
+  },
+  {
+    "timestamp": "2026-04-02T04:47:08.419585",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-02T04:47:10.641900",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:47:21.594915",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:47:30.499922",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:47:37.829793",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE007",
+    "details": "Opened: CASE007_20260401_085454_TCP_SUM_SERVER.txt"
+  },
+  {
+    "timestamp": "2026-04-02T04:47:41.636829",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:10.301257",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:17.272687",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE007",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:23.276631",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:26.995588",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE004",
+    "details": "Opened: CASE004_20260329_165446_Draft lease doc.docx"
+  },
+  {
+    "timestamp": "2026-04-02T04:48:30.676963",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:37.804488",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE004",
+    "details": "Opened: CASE004_20260329_165505_Court Bail doc.docx"
+  },
+  {
+    "timestamp": "2026-04-02T04:48:41.703357",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:53.318935",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:48:59.542009",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-02T04:49:06.375758",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-03T10:49:03.113722",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-04-03T10:49:08.409327",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-03T10:49:21.823474",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-03T10:49:26.384210",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE002",
+    "details": "Opened: CASE002_20260329_163716_footprint.jpg"
+  },
+  {
+    "timestamp": "2026-04-03T10:49:29.764383",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-03T10:49:46.214355",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE002",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-03T10:49:55.054901",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-04-03T10:50:11.395934",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-04-03T10:50:24.556621",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  },
+  {
+    "timestamp": "2026-06-02T07:19:02.998166",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGIN",
+    "case_id": "N/A",
+    "details": "Officer OFF001 logged in"
+  },
+  {
+    "timestamp": "2026-06-02T07:19:12.260483",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:19:28.035081",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE001",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:19:40.080944",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:19:48.705504",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_EVIDENCE",
+    "case_id": "CASE004",
+    "details": "Opened: CASE004_20260329_165446_Draft lease doc.docx"
+  },
+  {
+    "timestamp": "2026-06-02T07:19:52.844026",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:20:12.926465",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_CASE",
+    "case_id": "CASE004",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:20:30.845496",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "VIEW_AUDIT_LOG",
+    "case_id": "N/A",
+    "details": ""
+  },
+  {
+    "timestamp": "2026-06-02T07:20:46.274163",
+    "officer_id": "OFF001",
+    "role": "officer",
+    "action": "LOGOUT",
+    "case_id": "N/A",
+    "details": "officer OFF001 logged out"
+  },
+  {
+    "timestamp": "2026-06-02T07:21:17.986220",
+    "officer_id": "ADMIN001",
+    "role": "admin",
+    "action": "ADMIN_LOGIN",
+    "case_id": "N/A",
+    "details": "Admin ADMIN001 logged in"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "OFF001": {
+    "password": "pass123",
+    "name": "John Smith",
+    "active": true
+  },
+  "OFF002": {
+    "password": "pass123",
+    "name": "Sarah Johnson",
+    "active": true
+  },
+  "OFF003": {
+    "password": "pass123",
+    "name": "Michael Brown",
+    "active": true
+  },
+  "OFF004": {
+    "password": "pass123",
+    "name": "Emily Davis",
+    "active": true
+  },
+  "OFF010": {
+    "password": "safa123",
+    "name": "Safa Fathima",
+    "active": true
+  },
+  "OFF007": {
+    "password": "pass1234",
+    "name": "LEX",
+    "active": false
+  }
+}

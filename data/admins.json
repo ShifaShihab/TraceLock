@@ -1,0 +1,12 @@
+{
+  "ADMIN001": {
+    "password": "admin@123",
+    "name": "Super Admin",
+    "role": "superadmin"
+  },
+  "ADMIN002": {
+    "password": "admin456",
+    "name": "System Manager",
+    "role": "admin"
+  }
+}

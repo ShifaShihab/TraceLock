@@ -1,0 +1,210 @@
+{
+  "CASE001": {
+    "name": "Break in and theft",
+    "description": "On October 18, 2025, at approximately 1:45 AM, a break-in and theft occurred at a residence in Brooklyn, New York City, USA. Unknown suspect(s) gained entry by forcing open the rear door and removed cash, laptops, and jewelry from the premises.",
+    "officers": [
+      "OFF001",
+      "OFF002"
+    ],
+    "created_date": "2026-03-29T16:30:42.432601",
+    "created_by": "OFF001",
+    "evidence": [
+      {
+        "filename": "CASE001_20260329_163145_CCTV cam 1 footage.mp4",
+        "description": "CCTV footage showing two masked men breaking in to the property",
+        "officer_id": "OFF001",
+        "hash": "7e63d7c3a3eca70efae22addd5acc4dac62c02684fe6afe152acd0e020e4cb4f",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case1/CCTV cam 1 footage.mp4",
+        "timestamp": "2026-03-29T16:31:45.216317"
+      },
+      {
+        "filename": "CASE001_20260329_163231_cam 4.png",
+        "description": "A CCTV image of the two burglars inside the house",
+        "officer_id": "OFF001",
+        "hash": "690b1a9fd17270a9252e3b96fac2102de71014427678436eb9fca73397d59a23",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case1/cam 4.png",
+        "timestamp": "2026-03-29T16:32:31.937660"
+      },
+      {
+        "filename": "CASE001_20260329_163301_cam 2 still.jpg",
+        "description": "Camera footage",
+        "officer_id": "OFF001",
+        "hash": "0ca584028e7a39794975db30f7d71199c9275c8599dcd92994c29250a7887717",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case1/cam 2 still.jpg",
+        "timestamp": "2026-03-29T16:33:01.385948"
+      },
+      {
+        "filename": "CASE001_20260401_042528_TCP_SUM_SERVER.txt",
+        "description": "victim statement",
+        "officer_id": "OFF001",
+        "hash": "9b89ddfa9e48d8bbd0861c15e6cc5a08ffcb8d0de3d085f1be2d46e17e7bb5c3",
+        "file_path": "C:/Users/shehn/Downloads/TCP_SUM_SERVER.txt",
+        "timestamp": "2026-04-01T04:25:28.150183"
+      }
+    ]
+  },
+  "CASE002": {
+    "name": "Car Accident",
+    "description": "On November 5, 2025, at approximately 9:20 PM, a two-vehicle collision occurred at the intersection of Sunset Boulevard and North Highland Avenue in Los Angeles, California, USA. A speeding sedan ran a red light and struck an SUV crossing the intersection, causing significant damage to both vehicles. Skid marks and debris were observed at the scene, indicating high impact.",
+    "officers": [
+      "OFF003",
+      "OFF001"
+    ],
+    "created_date": "2026-03-29T16:35:46.987960",
+    "created_by": "OFF003",
+    "evidence": [
+      {
+        "filename": "CASE002_20260329_163636_Crash scene.jpg",
+        "description": "Car Crash scene",
+        "officer_id": "OFF003",
+        "hash": "fa8d02bf2950390641e3ebb6d0bc5db74ed76fdcd839282b5a6e0548473931e5",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case2/Crash scene.jpg",
+        "timestamp": "2026-03-29T16:36:36.223773"
+      },
+      {
+        "filename": "CASE002_20260329_163658_car-accident-rescue.mp4",
+        "description": "Crash scene footage",
+        "officer_id": "OFF003",
+        "hash": "5033e1f01e90fd043e53598f60db3c56711ebbdeb3c06ee25d3f33804df400f2",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case2/car-accident-rescue.mp4",
+        "timestamp": "2026-03-29T16:36:58.522239"
+      },
+      {
+        "filename": "CASE002_20260329_163716_footprint.jpg",
+        "description": "Footprints",
+        "officer_id": "OFF003",
+        "hash": "1e8c080180f633a4d44a895d1349060a6749b8e65412e131dee1db3bbf098e3d",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case2/footprint.jpg",
+        "timestamp": "2026-03-29T16:37:16.436675"
+      },
+      {
+        "filename": "CASE002_20260329_163802_Blood alcohol report.pdf",
+        "description": "Blood alcohol report",
+        "officer_id": "OFF003",
+        "hash": "b3af74e7df264d2d93aa31661f2434fa2a7fa68978a6be03c5715740c8944248",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case2/Blood alcohol report.pdf",
+        "timestamp": "2026-03-29T16:38:02.883382"
+      }
+    ]
+  },
+  "CASE003": {
+    "name": "Homicide",
+    "description": "On December 2, 2025, at approximately 8:10 PM, a homicide was discovered in a hotel room at a property in downtown Chicago, Illinois, USA. The victim, an elderly individual, was found unresponsive with visible signs of trauma inside the room, which showed indications of disturbance. Personal belongings were scattered, and no immediate witnesses were present at the scene.",
+    "officers": [
+      "OFF002",
+      "OFF004"
+    ],
+    "created_date": "2026-03-29T16:40:01.627148",
+    "created_by": "OFF002",
+    "evidence": [
+      {
+        "filename": "CASE003_20260329_164038_crime scene 101.jpg",
+        "description": "Crime scene still",
+        "officer_id": "OFF002",
+        "hash": "5ddba585c8fbc3b8fd4774f49ee871c11dc6dabd803d1cc214943906cfa26354",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case5/crime scene 101.jpg",
+        "timestamp": "2026-03-29T16:40:38.483680"
+      },
+      {
+        "filename": "CASE003_20260329_164120_will and testament.docx",
+        "description": "Will and testament legal document",
+        "officer_id": "OFF002",
+        "hash": "8f70faa95fe75f6fb64050e608be88e66ea8f62c0e039a7eed50e7f3fd3944c2",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case5/will and testament.docx",
+        "timestamp": "2026-03-29T16:41:20.326145"
+      },
+      {
+        "filename": "CASE003_20260329_164151_Toxicology report.pdf",
+        "description": "Toxicology report",
+        "officer_id": "OFF002",
+        "hash": "e7ee9d12d5693a486bc9b43edcf79ea8240553459f08bedcc541d12d8d335203",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case5/Toxicology report.pdf",
+        "timestamp": "2026-03-29T16:41:51.088098"
+      }
+    ]
+  },
+  "CASE004": {
+    "name": "Landowner vs. Renter Lease Dispute",
+    "description": "On September 14, 2025, at approximately 6:30 PM, a dispute was reported at a residential property in Austin, Texas, USA. The landowner stated that an argument arose with the renter regarding lease terms and alleged non-payment of rent. The complaint was filed by the landowner, citing a verbal confrontation inside the premises.",
+    "officers": [
+      "OFF001",
+      "OFF004"
+    ],
+    "created_date": "2026-03-29T16:54:13.146374",
+    "created_by": "OFF001",
+    "evidence": [
+      {
+        "filename": "CASE004_20260329_165446_Draft lease doc.docx",
+        "description": "Draft of lease",
+        "officer_id": "OFF001",
+        "hash": "4f6f0aae39323c02da697152085b71a3903f4cb8a239b16944f9bd7d69638891",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case3/Draft lease doc.docx",
+        "timestamp": "2026-03-29T16:54:47.005029"
+      },
+      {
+        "filename": "CASE004_20260329_165505_Court Bail doc.docx",
+        "description": "Anticipatory bail",
+        "officer_id": "OFF001",
+        "hash": "2a7326df5217003349aef65eaf1614364fb6a0efc97a6a9400f706af53e10d68",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case3/Court Bail doc.docx",
+        "timestamp": "2026-03-29T16:55:05.016655"
+      },
+      {
+        "filename": "CASE004_20260329_165542_burglar cam.mp4",
+        "description": "Alleged staged break in cctv",
+        "officer_id": "OFF001",
+        "hash": "95572bbf8cafd7e8079c7e8b26a5d897e2959025e166ad21614fa48ffadcefc8",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case3/burglar cam.mp4",
+        "timestamp": "2026-03-29T16:55:42.624342"
+      }
+    ]
+  },
+  "CASE005": {
+    "name": "Forced enrty investigation",
+    "description": "On August 22, 2025, at approximately 11:50 PM, an attempted break-in was reported at a residence in Seattle, Washington, USA. An unidentified individual, known to the occupant, attempted to gain entry by repeatedly tampering with the front door lock and windows. The suspect fled the scene without gaining access, and no property was reported stolen.",
+    "officers": [
+      "OFF001",
+      "OFF002"
+    ],
+    "created_date": "2026-03-29T16:58:45.917219",
+    "created_by": "OFF001",
+    "evidence": [
+      {
+        "filename": "CASE005_20260329_165931_Suspect cctv still.jpg",
+        "description": "Suspect CCTV image",
+        "officer_id": "OFF001",
+        "hash": "9508e883c1dcd1c9c84c1d9da4917d45ba92dd70f4bb43d1a32f689ebb0625e3",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case4/Suspect cctv still.jpg",
+        "timestamp": "2026-03-29T16:59:31.333051"
+      },
+      {
+        "filename": "CASE005_20260329_165955_Draft of leave and licence.docx",
+        "description": "Restrainment Order",
+        "officer_id": "OFF001",
+        "hash": "8a5ffa4137783ce70097959dcdf4039f22aa965e3bafc1778364800553991aed",
+        "file_path": "C:/Users/abhir/Desktop/evidence/case4/Draft of leave and licence.docx",
+        "timestamp": "2026-03-29T16:59:55.740535"
+      }
+    ]
+  },
+  "CASE007": {
+    "name": "BANK",
+    "description": "DEMO",
+    "officers": [
+      "OFF001",
+      "OFF002"
+    ],
+    "created_date": "2026-04-01T08:54:07.679885",
+    "created_by": "OFF001",
+    "evidence": [
+      {
+        "filename": "CASE007_20260401_085454_TCP_SUM_SERVER.txt",
+        "description": "TEST",
+        "officer_id": "OFF001",
+        "hash": "9b89ddfa9e48d8bbd0861c15e6cc5a08ffcb8d0de3d085f1be2d46e17e7bb5c3",
+        "file_path": "C:/Users/shehn/Downloads/TCP_SUM_SERVER.txt",
+        "timestamp": "2026-04-01T08:54:54.613860"
+      }
+    ]
+  }
+}
