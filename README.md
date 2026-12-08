@@ -88,6 +88,54 @@ TraceLock/
 
 ---
 
+## 🚀 How to Run TraceLock
+
+### Download and Run (Windows)
+
+1. Visit the [Releases](../../releases) section.
+2. Download the latest `TraceLock.exe`.
+3. Move the downloaded file to a folder of your choice.
+4. Double-click `TraceLock.exe` to launch the application.
+5. The application automatically creates the required data folder if it does not exist.
+6. Log in using the available administrator or officer credentials.
+
+### Important Notes
+
+- TraceLock is currently designed for Windows.
+- Python installation is not required when using the executable.
+- The application stores case details, evidence records and audit logs in its data folder.
+- Do not delete the data folder while using the application.
+- Keep backups of the data folder to preserve your records.
+- Windows SmartScreen may display a warning because the executable is not digitally signed.
+
+### Run from Source Code
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ShifaShihab/TraceLock.git
+   ```
+
+2. Open the project directory:
+
+   ```bash
+   cd TraceLock
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   pip install customtkinter reportlab pillow
+   ```
+
+4. Run the application:
+
+   ```bash
+   python main.py
+   ```
+
+---
+
 # 📸 Screenshots
 
 ## 🔐 Officer Login
